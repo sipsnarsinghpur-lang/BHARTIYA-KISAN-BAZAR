@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>भारतीय किसान बाज़ार (BKB)</title>
+    <style>
+        /* मोबाइल-फ्रेंडली और आधुनिक डिज़ाइन के लिए CSS */
+        :root {
+            --primary: #2e7d32;
+            --secondary: #27ae60;
+            --dark: #2c3e50;
+            --light: #f4fbf4;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Arial', sans-serif; }
+        body { background-color: var(--light); color: var(--dark); line-height: 1.6; }
+        
+        /* हेडर और नेविगेशन */
+        header { background: var(--primary); color: white; padding: 20px 15px; text-align: center; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        header h1 { font-size: 20pt; }
+        header p { font-size: 11pt; opacity: 0.9; }
+
+        /* मुख्य कंटेनर */
+        .container { padding: 15px; max-width: 600px; margin: 0 auto; }
+
+        /* बैनर / इंट्रो */
+        .hero { background: white; padding: 20px; border-radius: 10px; text-align: center; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); border-bottom: 4px solid var(--secondary); }
+        .hero h2 { color: var(--primary); font-size: 16pt; margin-bottom: 10px; }
+
+        /* फ्लो चार्ट सेक्शन */
+        .flow-section { background: #e8f5e9; padding: 15px; border-radius: 10px; margin-bottom: 20px; text-align: center; border: 1px dashed var(--secondary); }
+        .flow-step { background: white; border: 2px solid var(--secondary); padding: 8px 12px; border-radius: 20px; display: inline-block; margin: 5px; font-weight: bold; font-size: 10pt; }
+        .arrow { color: var(--primary); font-weight: bold; font-size: 14pt; }
+
+        /* फीचर्स कार्ड */
+        .card { background: white; padding: 15px; border-radius: 10px; margin-bottom: 15px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
+        .card h3 { color: var(--primary); font-size: 13pt; margin-bottom: 8px; border-left: 4px solid var(--secondary); padding-left: 8px; }
+        .card p { font-size: 10.5pt; color: #555; text-align: justify; }
+
+        /* सामग्री तालिका (टेबल) */
+        .table-responsive { width: 100%; overflow-x: auto; background: white; border-radius: 10px; padding: 10px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
+        table { width: 100%; border-collapse: collapse; margin-top: 5px; }
+        th, td { padding: 10px; text-align: left; border-bottom: 1px solid #edf2ed; font-size: 10pt; }
+        th { background-color: #e8f5e9; color: var(--primary); }
+
+        /* बटन */
+        .btn { display: block; background: var(--secondary); color: white; text-align: center; padding: 12px; border-radius: 25px; text-decoration: none; font-weight: bold; margin: 20px 0; box-shadow: 0 3px 6px rgba(0,0,0,0.1); }
+        .btn:active { background: var(--primary); }
+
+        /* फुटर */
+        footer { text-align: center; padding: 20px; font-size: 9pt; color: #7f8c8d; background: #fff; border-top: 1px solid #edf2ed; margin-top: 30px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>भारतीय किसान बाज़ार (BKB)</h1>
+        <p>डिजिटल कृषि क्रांति – समृद्ध किसान, आत्मनिर्भर भारत</p>
+    </header>
+
+    <div class="container">
+        
+        <div class="hero">
+            <h2>स्मार्ट डिजिटल कृषि ईकोसिस्टम</h2>
+            <p>किसानों के लिए एक ही छत के नीचे अनाज खरीद, ऑनलाइन बिक्री और खाद-बीज की संपूर्ण व्यवस्था।</p>
+        </div>
+
+        <h2>कार्यप्रणाली (Process Flow)</h2>
+        <div class="flow-section">
+            <div class="flow-step">पंजीकरण (QR ID)</div> <span class="arrow">→</span>
+            <div class="flow-step">स्लлот बुकिंग</div> <span class="arrow">→</span>
+            <div class="flow-step">QR स्कैन (मंडी)</div> <span class="arrow">→</span>
+            <div class="flow-step" style="background: var(--primary); color: white;">फसल जाँच केंद्र</div>
+            <p style="margin-top: 10px; font-size: 9.5pt; font-weight: bold; color: #555;">[ स्वचालित तौल एवं सीधी डिजिटल ग्रेडिंग ]</p>
+        </div>
+
+        <h2>मुख्य सेवाएँ (Our Services)</h2>
+        
+        <div class="card">
+            <h3>1. QR-आधारित अनाज खरीद</h3>
+            <p>मंडी में बिना कतार के प्रवेश, वैज्ञानिक मशीनों द्वारा त्वरित नमी व गुणवत्ता परीक्षण और सीधे बैंक खाते में सुरक्षित DBT भुगतान।</p>
+        </div>
+
+        <div class="card">
+            <h3>2. ऑनलाइन अनाज विक्रय (E-Auction)</h3>
+            <p>स्थानीय मंडियों की सीमा समाप्त। डिजिटल लैब रिपोर्ट देखकर देशभर के प्रमाणित व्यापारी सीधे मोबाइल ऐप पर लाइव ऊंची बोली लगाएंगे।</p>
+        </div>
+
+        <div class="card">
+            <h3>3. ऑनलाइन खाद-बीज बाज़ार</h3>
+            <p>सरकारी व रियायती दरों पर उत्तम खाद (Urea/DAP), प्रमाणित बीज और आधुनिक यंत्रों की घर बैठे खरीदी एवं त्वरित डिलीवरी।</p>
+        </div>
+
+        <h2>कृषि सामग्री एवं आपूर्ति</h2>
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr>
+                        <th>सामग्री</th>
+                        <th>विशेषता</th>
+                        <th>वितरण</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>खाद (Urea/DAP)</strong></td>
+                        <td>सब्सिडी रेट पर</td>
+                        <td>होम डिलीवरी</td>
+                    </tr>
+                    <tr>
+                        <td><strong>उन्नत बीज</strong></td>
+                        <td>प्रमाणित एवं हाइब्रिड</td>
+                        <td>कूरियर सेवा</td>
+                    </tr>
+                    <tr>
+                        <td><strong>कृषि यंत्र</strong></td>
+                        <td>किराया / खरीद विकल्प</td>
+                        <td>लोकल डीलर</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <a href="tel:8839194116" class="btn">परियोजना टीम से संपर्क करें</a>
+
+    </div>
+
+    <footer>
+        <p><strong>मलखान सिंह पटैल</strong> | श्रीजी जनकल्याण सेवा समिति</p>
+        <p>© 2026 भारतीय किसान बाज़ार परियोजना | सर्वाधिकार सुरक्षित</p>
+    </footer>
+
+</body>
+</html>
